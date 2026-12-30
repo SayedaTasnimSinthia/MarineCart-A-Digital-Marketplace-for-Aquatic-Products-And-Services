@@ -1,0 +1,155 @@
+.admin-logo-static {
+    cursor: default;
+    user-select: none;
+}
+
+.admin-nav-link {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--ocean-blue);
+    padding: 0 6px;
+    transition: color 0.2s ease;
+}
+
+.admin-nav-link:hover {
+    color: var(--aqua-teal);
+}
+
+.btn-admin-static:hover {
+    border-color: var(--ocean-blue);
+    transform: none;
+}
+
+.admin-section {
+    padding: 70px 0 100px 0;
+    min-height: calc(100vh - 430px);
+}
+
+.admin-header {
+    text-align: center;
+    margin-bottom: 52px;
+}
+
+.admin-title {
+    display: inline-block;
+    position: relative;
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: var(--ocean-blue);
+    line-height: 1;
+    letter-spacing: -0.5px;
+    padding-bottom: 14px;
+    margin: 0;
+}
+
+.admin-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background-color: var(--coral-orange);
+    border-radius: var(--radius-full);
+}
+
+.admin-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    max-width: 1040px;
+    margin: 0 auto;
+}
+
+.admin-card {
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1.5px solid rgba(11, 37, 69, 0.1);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    padding: 28px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    text-decoration: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.admin-card:hover {
+    background: #ffffff;
+    border-color: var(--aqua-teal);
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-2px);
+}
+
+.admin-card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.admin-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.admin-card-heading i {
+    font-size: 1.2rem;
+    color: var(--aqua-teal);
+    width: 22px;
+    text-align: center;
+}
+
+.admin-card-heading h3 {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--ocean-blue);
+    margin: 0;
+}
+
+.admin-card-content p {
+    font-size: 0.93rem;
+    color: #475569;
+    line-height: 1.5;
+    margin: 0;
+    padding-left: 34px;
+}
+
+.admin-card-arrow {
+    font-size: 0.95rem;
+    color: #94a3b8;
+    flex-shrink: 0;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.admin-card:hover .admin-card-arrow {
+    color: var(--aqua-teal);
+    transform: translateX(4px);
+}
+
+.footer-disabled-link {
+    cursor: default !important;
+}
+
+.footer-col ul li a.footer-disabled-link:hover,
+.footer-social-links a.footer-disabled-link:hover {
+    color: inherit;
+}
+
+@media (max-width: 820px) {
+    .admin-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .admin-card {
+        padding: 22px 20px;
+    }
+
+    .admin-title {
+        font-size: 2.1rem;
+    }
+}

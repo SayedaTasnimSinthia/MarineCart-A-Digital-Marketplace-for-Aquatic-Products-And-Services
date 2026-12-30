@@ -170,6 +170,9 @@ $fixed_products = [
                     <li><a href="guides.php">Care Guides</a></li>
                     <li><a href="consultation.php">Consulting</a></li>
                     <li><a href="contactus.php">Contact Us</a></li>
+                    <?php if (!empty($_SESSION['customer_id'])): ?>
+                        <li><a href="customer-dashboard.php">Dashboard</a></li>
+                    <?php endif; ?>
                 </ul>
 
                 <div class="nav-actions">
@@ -177,10 +180,13 @@ $fixed_products = [
                         <i class="fa-solid fa-cart-shopping"></i>
                         <span class="badge-count" id="cartBadgeCount">0</span>
                     </a>
-                    <a href="login.php" class="btn btn-outline btn-signin">Register / Login</a>
+                       <?php if (!empty($_SESSION['customer_id'])): ?>
+                        <a href="customer-dashboard.php?logout=1" class="btn btn-outline btn-signin">Logout</a>
+                    <?php else: ?>
+                        <a href="login.php" class="btn btn-outline btn-signin">Register / Login</a>
+                    <?php endif; ?>
                 </div>
             </div>
-        </div>
     </header>
 
     <section class="hero-section">
